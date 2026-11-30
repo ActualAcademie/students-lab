@@ -1,0 +1,358 @@
+RAPPORT DE SYNTHÈSE
+Fonctionnalités prévues pour la plateforme d’apprentissage
+
+Document destiné à la prise de connaissance du responsable
+État : synthèse du cahier des charges en cours
+Date : 27 novembre 2026
+
+1. PRÉSENTATION DU PROJET
+
+La plateforme doit permettre à des étudiants majeurs de suivre une formation
+hybride en développement web : apprentissage autonome, exercices pratiques et
+séances planifiées. Elle réunit le contenu pédagogique, les évaluations, le
+suivi des étudiants et la gestion administrative dans un même service.
+
+Le fonctionnement repose sur des cursus organisés en projets et tâches, une
+progression individualisée et des revues de projets entre étudiants lorsque le
+cursus le prévoit. La première mise en production est prévue sous six mois,
+avec un budget contraint et un déploiement en plusieurs phases.
+
+La plateforme est prévue pour une seule organisation de formation. Elle doit
+pouvoir accueillir plusieurs campus et cohortes. Les formations visées sont la
+formation continue, les formations en CFA et les parcours certifiants.
+Le dépôt GitHub de référence du projet est
+https://github.com/ActualAcademie/students-lab.git
+
+2. UTILISATEURS ET RESPONSABILITÉS
+
+ÉTUDIANT
+- Accéder à son cursus, à son calendrier et aux activités ouvertes pour sa
+  cohorte.
+- Consulter les cours, supports, images et liens vers la documentation.
+- Réaliser les tâches, exercices et quiz, puis consulter sa progression et ses
+  résultats.
+- Associer le dépôt GitHub demandé aux exercices.
+- Déposer et suivre ses propres documents administratifs.
+- Consulter son historique de présence et participer aux revues de projets
+  lorsque celles-ci sont activées.
+
+MENTOR
+- Gérer le contenu et le suivi pédagogique des cohortes qui lui sont confiées.
+- Créer des cursus, projets, tâches, exercices, quiz et évaluations.
+- Organiser les activités et le calendrier pédagogique de sa cohorte.
+- Consulter les progrès, travaux et résultats des étudiants de ses cohortes.
+- Rédiger des feedbacks internes et suivre les revues entre étudiants.
+- Autoriser, si nécessaire, des tentatives supplémentaires de quiz.
+- Corriger ou forcer manuellement un automatisme en cas de bug ou de blocage,
+  avec un motif et une trace dans l’historique.
+- Tester les cursus qu’il a lui-même créés en mode étudiant et réinitialiser
+  les données de ce test. Il ne peut pas effectuer ces opérations sur le cursus
+  créé par un autre mentor.
+- Un mentor ne peut pas approuver son propre contenu pédagogique.
+
+ADMIN, POUR L’ADMINISTRATIF
+- Gérer les comptes étudiants, inscriptions, dossiers administratifs, campus,
+  cohortes et présences.
+- Valider les documents administratifs et corriger les présences selon les
+  droits prévus.
+- Consulter les notes uniquement après la clôture des échéances et leur
+  validation pédagogique.
+- Ne pas accéder à l’espace pédagogique des mentors, aux brouillons, aux
+  tentatives détaillées de quiz, aux soumissions détaillées ni aux feedbacks
+  pédagogiques.
+- Ne pas gérer les retards et pénalités des activités pédagogiques.
+
+SUPER ADMIN, RESPONSABLE PÉDAGOGIQUE
+- Disposer d’un accès complet à toutes les parties et données de la plateforme.
+- Gérer les comptes mentors et les cursus, arbitrer les désaccords et valider
+  les contenus.
+- Pouvoir forcer la publication d’un contenu sans test préalable, avec
+  journalisation de l’intervention.
+
+Les accès et opérations sensibles sont historisés. Les signalements liés à la
+violence, au harcèlement ou à la discrimination sont réservés au Super Admin et
+aux référents nommément désignés.
+
+3. ORGANISATION DES FORMATIONS
+
+STRUCTURE PÉDAGOGIQUE
+
+Cursus -> Projets -> Tâches et QCM
+
+- Un cursus contient un ou plusieurs projets.
+- Chaque projet contient des tâches ordonnées et peut inclure des QCM.
+- Un QCM intégré au projet compte comme une tâche pour la note et la
+  progression.
+- Les mentors définissent l’ordre des projets, des tâches et des QCM.
+- Les éléments de même type gardent une présentation cohérente dans toute la
+  plateforme.
+- Les projets et tâches peuvent inclure du texte, des images, des liens de
+  documentation, des objectifs, des prérequis et des échéances.
+
+CRÉATION ET PUBLICATION DES CONTENUS
+
+- Les mentors peuvent créer et réutiliser leurs cursus.
+- Les statuts de contenu sont : brouillon, en validation, approuvé, publié.
+- Le créateur soumet son contenu à un autre mentor ou au Super Admin pour un
+  test et une validation indépendants.
+- Seul un contenu approuvé est publié, sauf publication forcée par le Super
+  Admin.
+- Une modification d’un cursus publié crée une nouvelle version.
+- Seul le Super Admin décide si une cohorte en cours adopte cette nouvelle
+  version.
+
+COHORTES ET CAMPUS
+
+- Un étudiant appartient à une seule cohorte à la fois.
+- Chaque cohorte suit un cursus commun et dépend d’un seul campus.
+- Un même cursus peut être attribué à plusieurs cohortes avec des dates
+  différentes.
+- Le calendrier est défini par cohorte, indépendamment du modèle de cursus.
+- Les cohortes portent un nom comprenant l’année et le campus. Leur clôture et
+  leur archivage sont faits manuellement par l’Admin.
+- Un transfert de cohorte conserve la progression et les résultats des
+  activités équivalentes. Le Super Admin décide du traitement des activités sans
+  équivalent.
+- Les jours de formation sont choisis pour chaque cohorte. Les jours fériés
+  officiels et fermetures sont déterminés selon le campus.
+- Le calendrier peut être généré à partir d’une date et d’une durée, sans
+  placer de journées de formation les week-ends, jours fériés ou jours de
+  fermeture.
+- Les journées d’alternance peuvent être identifiées comme présence à l’école
+  ou en entreprise. L’Administration peut corriger cette affectation.
+- L’ordre reste celui du cursus, mais les dates d’ouverture et de fin prévue
+  sont attribuées séparément aux projets, tâches et QCM de chaque cohorte.
+- Une activité est verrouillée avant sa date d’ouverture. Les dates utilisent
+  le fuseau horaire du campus.
+- Un jour férié avant une échéance ajoute un jour ouvré à la deadline du projet.
+
+4. APPRENTISSAGE ET ÉVALUATION
+
+TYPES DE CORRECTION
+
+Pour chaque tâche, le mentor choisit le mode de correction :
+- Auto-validation, par exemple par des critères ou un checker automatique.
+- Correcteur, avec note et retour d’un correcteur habilité.
+- Manual Review, selon des critères et points définis par le mentor.
+- Une tâche peut combiner checker et évaluation humaine. Leurs pondérations
+  sont configurées par le mentor et totalisent 100 %.
+- Chaque tâche notée et chaque QCM reçoit un coefficient dans le cursus.
+  Le Super Admin définit les règles globales de pondération.
+
+EXERCICES ET CHECKER GITHUB
+
+- L’étudiant peut envoyer un exercice au checker autant de fois qu’il le
+  souhaite pendant la période d’accès.
+- Le score retenu est celui de la dernière soumission.
+- L’exercice est clôturé lorsque le score brut du checker atteint 100 %.
+- Toute soumission après l’échéance reçoit un coefficient de 0,65. Par exemple,
+  80/100 devient 52/100.
+- Les activités restent accessibles après l’échéance jusqu’à la fin de la
+  période du cursus, sous réserve de leur règle de clôture.
+- Le checker est lancé à la demande et utilise un dépôt GitHub public ou privé
+  connecté via GitHub App ou OAuth. L’étudiant crée son dépôt selon le contrat
+  défini pour l’exercice.
+- Le contrat précise la branche, les chemins et fichiers attendus, les
+  commandes et la version du checker.
+- Les vérifications peuvent couvrir la structure, le nommage, les motifs, la
+  syntaxe, le fonctionnement, les cas limites et la polyvalence du script.
+- Les critères et consignes sont visibles avant l’envoi. Les cas de test
+  complets restent masqués. Après exécution, l’étudiant voit les résultats par
+  test et des indices limités.
+- Le code est exécuté dans un environnement isolé et limité. Les jetons GitHub
+  ne sont pas transmis à l’environnement d’exécution.
+- Le langage et l’environnement du premier exercice pilote restent à définir.
+- Un terminal Linux intégré et isolé est prévu dès le lancement.
+
+QUIZ
+
+- Les quiz de lancement sont des QCM. Une question peut comporter plusieurs
+  bonnes réponses et accorder des points partiels selon la précision des choix.
+- L’ordre des questions et des réponses est mélangé.
+- Le quiz est effectué une seule fois par défaut. Le mentor peut autoriser des
+  tentatives supplémentaires, une par une. La dernière tentative détermine le
+  score retenu.
+- La durée maximale est définie par quiz. À la fin du temps, les réponses
+  enregistrées sont soumises automatiquement.
+- À la fin, le score et la correction sont affichés.
+- Le système enregistre les sorties du curseur de la fenêtre ou le passage en
+  arrière-plan lorsque le navigateur expose ces événements. Le score baisse à
+  un rythme en points par minute défini pour le quiz.
+- En cas de problème technique ou de sortie involontaire, l’étudiant peut se
+  justifier. Le mentor peut annuler la pénalité avec un motif. Il peut annuler
+  la pénalité, mais une nouvelle tentative nécessite une autorisation dédiée.
+- Les pénalités de sortie d’écran et de retard se cumulent.
+- Un quiz d’évaluation hebdomadaire peut être programmé le vendredi à une heure
+  précise. Il s’ouvre automatiquement pour les étudiants connectés et est
+  présenté à la prochaine connexion des étudiants absents. Il est obligatoire
+  selon le parcours prévu.
+
+NOTATION ET PROGRESSION
+
+- Le seuil de réussite est de 80 % par cursus. La moyenne générale est aussi
+  calculée à partir des activités et de leurs coefficients.
+- Une activité notée non remise à la fin de la période du cursus compte pour
+  zéro dans le score global.
+- La progression d’un cours correspond à la part des activités obligatoires
+  terminées. Une activité est terminée lorsque son critère de validation est
+  atteint.
+- Le passage de la deadline ne clôt pas automatiquement un cours et ne change
+  pas son pourcentage d’avancement réel.
+- Un redoublement de trimestre réinitialise uniquement les scores et
+  validations du trimestre concerné. L’historique antérieur est conservé.
+- Les exceptions aux pénalités sont décidées par le mentor ou le Super Admin
+  avec un motif et un historique.
+
+5. REVUES ENTRE ÉTUDIANTS ET RENDEZ-VOUS
+
+- Les échanges entre étudiants sont limités aux revues de projets peer-to-peer.
+  Aucun forum général ou messagerie d’entraide n’est prévu au lancement.
+- Le mentor décide pour chaque cursus ou projet si les revues sont activées,
+  obligatoires et prises en compte dans la progression.
+- Les revues sont attribuées automatiquement. Leur nombre peut varier.
+- Leur validation est binaire : la revue a été réalisée ou non.
+- Le mentor définit les critères à partir d’un modèle pédagogique et modère les
+  échanges. Les étudiants peuvent signaler un retour inapproprié.
+- Le Super Admin tranche les désaccords et signalements.
+- Des entretiens blancs peuvent être planifiés par cohorte. Ils sont
+  obligatoires lorsque le cursus le prévoit.
+
+6. PRÉSENCES ET ÉMARGEMENT
+
+- La plateforme affiche une demande d’émargement le matin et l’après-midi aux
+  jours et heures configurés par cohorte.
+- La durée et les heures des fenêtres sont configurables par cohorte. Le fuseau
+  du campus s’applique.
+- Une tolérance de trois minutes est accordée. Après clôture, l’étudiant ne
+  peut plus émarger lui-même.
+- Sans émargement le matin, l’étudiant est marqué absent pour la matinée et
+  l’accès au cursus est bloqué jusqu’à régularisation par l’administration.
+  L’émargement de l’après-midi reste accessible.
+- Les jours fériés sont des jours de repos, sans émargement.
+- En présentiel, le pointage s’effectue dans la plateforme au moment prévu.
+- À distance, le pointage est complété par des traces d’activité : présence à
+  la réunion Meet en synchrone, ou activités pédagogiques terminées pendant la
+  demi-journée en asynchrone.
+- Meet sert de preuve complémentaire et ne modifie pas automatiquement le
+  statut d’émargement.
+- Les rituels obligatoires Google Meet sont suivis séparément par réunion et
+  par étudiant : présence, retard, absence, heure d’arrivée, heure de départ,
+  durée, interruption, départ anticipé et périodes sans caméra lorsque ces
+  données sont disponibles.
+- La caméra désactivée n’entraîne pas automatiquement le statut absent.
+- En phase pilote, le mentor peut saisir ces informations manuellement. Une
+  intégration future pourra importer seulement les données effectivement
+  disponibles auprès de Google Meet.
+- L’Admin ou un mentor habilité peut corriger une présence après clôture avec
+  motif obligatoire. Les corrections sont historisées.
+- L’Admin peut définir un seuil d’absence déclenchant une alerte qui lui est
+  adressée.
+- Les exports de présence sont disponibles à l’Admin et aux mentors pour leurs
+  cohortes.
+
+7. SUIVI ADMINISTRATIF ET QUALITÉ
+
+DOSSIERS ÉTUDIANTS
+
+- Les documents attendus et leurs échéances sont configurés par formation.
+- L’étudiant peut déposer les pièces qui le concernent et suivre leur statut.
+- L’Admin valide les documents, demande un complément et enregistre les motifs
+  de refus.
+- L’Admin consulte les documents administratifs ; l’étudiant consulte les
+  siennes ; les mentors n’y ont pas accès. Le Super Admin a un accès complet.
+- Les pièces sont stockées de façon privée et leur accès, téléchargement,
+  modification et validation sont tracés.
+- Un rappel demande à l’Administration d’archiver le dossier à la fin de la
+  période d’étude. L’archivage est manuel et suit les règles de conservation
+  applicables.
+
+FEEDBACKS ET EXPORTS
+
+- Les mentors peuvent rédiger des feedbacks internes propres à leurs cohortes,
+  libres ou associés à des étiquettes prédéfinies.
+- Les étiquettes administratives sont gérées par l’Admin ; les étiquettes
+  pédagogiques par le mentor ou le Super Admin.
+- Les feedbacks ne sont pas visibles par l’étudiant dans l’usage courant.
+  Toute modification conserve l’historique, l’auteur et la date.
+- L’Admin et le Super Admin peuvent générer des PDF à partir de modèles
+  préconfigurés : relevé de notes validé, diplôme effectivement délivré,
+  attestation ou synthèse autorisée.
+- Les informations confidentielles et les dossiers administratifs sont exclus
+  des exports par défaut.
+
+QUALITÉ ET SITUATIONS SENSIBLES
+
+- La plateforme organise les preuves utiles au suivi qualité par formation,
+  cohorte et bénéficiaire, avec auteur, date, statut et historique.
+- Elle aide à documenter l’accompagnement, les évaluations, les réclamations,
+  les difficultés et les actions d’amélioration.
+- Elle prend en compte la formation continue, le CFA et les parcours
+  certifiants. La conformité de l’organisme doit être évaluée séparément.
+- Les signalements sensibles sont conservés dans un espace restreint, distinct
+  des dossiers ordinaires.
+
+8. EXPÉRIENCE, ACCÈS ET PROTECTION
+
+- Interface française au lancement, utilisable sur ordinateur et mobile.
+- L’expérience d’apprentissage est vivante, ludique, interactive et orientée
+  pratique, avec des repères visuels qui valorisent la progression.
+- Le système graphique reprend la palette de couleurs du site Actual académie,
+  avec couleurs partagées et contrastes vérifiés. Les pages et composants
+  gardent une identité propre à la plateforme.
+- La disposition reprend les repères d’un environnement de développement :
+  navigation latérale, zone centrale et panneaux contextuels. Dans les
+  exercices, les consignes, l’éditeur, le terminal et les résultats du checker
+  partagent un espace de travail réorganisable sur mobile, sans copie de
+  l’interface ou des éléments graphiques du logiciel de référence.
+- Navigation claire et cohérente pour les projets et tâches de même type.
+- Modals privilégiées pour les actions courtes, afin de limiter les pages
+  superflues. Les parcours longs et contenus riches disposent d’un espace adapté.
+- Les mises à jour importantes apparaissent en temps réel, avec une cible de
+  cinq secondes en fonctionnement normal.
+- Les données administratives et pédagogiques sont accessibles selon le rôle.
+- Les fonctionnalités prévues sont accessibles selon les rôles et permissions,
+  sans niveaux d’offre ni options payantes.
+- Les actions importantes et corrections sont historisées.
+- L’accessibilité vise WCAG 2.2 niveau AA. Les obligations applicables, dont
+  l’éventuel RGAA, sont à vérifier avant le lancement.
+- Les règles de sécurité, sauvegarde, confidentialité, conservation et RGPD
+  seront précisées pendant la conception technique.
+- Les pages et actions courantes doivent rester réactives sur ordinateur et
+  mobile. Le checker et les exports longs fonctionnent en arrière-plan, avec
+  suivi d’état, sans bloquer l’interface.
+- Le checker doit traiter plusieurs milliers d’exécutions par jour pour une
+  capacité cible de 100 à 500 étudiants, absorber les pointes avec une file
+  d’attente et des limites de concurrence, et préserver les autres fonctions.
+- Les objectifs chiffrés, mesures de surveillance et scénarios de charge seront
+  définis pendant la conception technique.
+- L’architecture doit être modulaire, organisée par domaines fonctionnels et
+  séparer l’interface, les règles métier, l’accès aux données et les services
+  externes.
+- Les composants d’interface, styles et règles métier communs doivent être
+  réutilisables, documentés et cohérents. Les modules doivent rester lisibles,
+  faiblement couplés et simples à faire évoluer.
+
+9. DÉPLOIEMENT PRÉVU
+
+PHASE PILOTE
+
+La première phase vise un cursus complet sur une cohorte pilote. Elle comprend
+les rôles, cursus, projets et tâches, la progression, les notes, un premier
+exercice avec checker GitHub, le terminal Linux isolé, les documents
+administratifs essentiels, les présences, l’émargement, les liens Google Meet
+associés manuellement, les revues peer-to-peer si le cursus les prévoit et les
+exports PDF nécessaires.
+
+PHASES ULTÉRIEURES
+
+La création et la synchronisation automatiques des réunions via Google
+Calendar/Meet, les badges et certificats, les notifications multicanales et les
+analyses détaillées pourront être développés après le socle pilote. Les critères
+des badges et certificats restent à définir.
+
+CAPACITÉ ENVISAGÉE
+
+La plateforme doit viser 100 à 500 étudiants et plusieurs milliers de tests du
+checker par jour.
+
+FIN DU RAPPORT
