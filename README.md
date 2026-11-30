@@ -13,20 +13,34 @@ Le dépôt GitHub de référence est
 ## Sommaire
 
 [Vision et périmètre](#vision-et-périmètre)
+
 [Structure pédagogique](#structure-pédagogique)
+
 [Rôles et permissions](#rôles-et-permissions)
+
 [Fonctionnalités pédagogiques](#fonctionnalités-pédagogiques)
+
 [Progression et notation](#progression-et-notation)
+
 [Cohortes, campus et calendriers](#cohortes-campus-et-calendriers)
+
 [Présences et émargement](#présences-et-émargement)
+
 [Gestion administrative](#gestion-administrative)
+
 [Peer review et entretiens blancs](#peer-review-et-entretiens-blancs)
+
 [Checker GitHub et terminal Linux](#checker-github-et-terminal-linux)
+
 [Qualité, sécurité et accessibilité](#qualité-sécurité-et-accessibilité)
+
 [Expérience utilisateur](#expérience-utilisateur)
+
 [Phasage](#phasage)
+
 [Capacité visée et décisions
   techniques](#capacité-visée-et-décisions-techniques)
+  
 [Documentation](#documentation)
 
 ## Vision et périmètre
