@@ -1,11 +1,15 @@
-RAPPORT DE SYNTHÈSE
+╔══════════════════════════════════════════════════════════════════════════╗
+║                    RAPPORT DE SYNTHÈSE                                   ║
+╚══════════════════════════════════════════════════════════════════════════╝
 Fonctionnalités prévues pour la plateforme d’apprentissage
 
 Document destiné à la prise de connaissance du responsable
 État : synthèse du cahier des charges en cours
 Date : 27 novembre 2026
 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 1. PRÉSENTATION DU PROJET
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 La plateforme doit permettre à des étudiants majeurs de suivre une formation
 hybride en développement web : apprentissage autonome, exercices pratiques et
@@ -23,9 +27,11 @@ formation continue, les formations en CFA et les parcours certifiants.
 Le dépôt GitHub de référence du projet est
 https://github.com/ActualAcademie/students-lab.git
 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 2. UTILISATEURS ET RESPONSABILITÉS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-ÉTUDIANT
+▶ ÉTUDIANT
 - Accéder à son cursus, à son calendrier et aux activités ouvertes pour sa
   cohorte.
 - Consulter les cours, supports, images et liens vers la documentation.
@@ -36,7 +42,7 @@ https://github.com/ActualAcademie/students-lab.git
 - Consulter son historique de présence et participer aux revues de projets
   lorsque celles-ci sont activées.
 
-MENTOR
+▶ MENTOR
 - Gérer le contenu et le suivi pédagogique des cohortes qui lui sont confiées.
 - Créer des cursus, projets, tâches, exercices, quiz et évaluations.
 - Organiser les activités et le calendrier pédagogique de sa cohorte.
@@ -50,7 +56,7 @@ MENTOR
   créé par un autre mentor.
 - Un mentor ne peut pas approuver son propre contenu pédagogique.
 
-ADMIN, POUR L’ADMINISTRATIF
+▶ ADMIN, POUR L’ADMINISTRATIF
 - Gérer les comptes étudiants, inscriptions, dossiers administratifs, campus,
   cohortes et présences.
 - Valider les documents administratifs et corriger les présences selon les
@@ -62,7 +68,7 @@ ADMIN, POUR L’ADMINISTRATIF
   pédagogiques.
 - Ne pas gérer les retards et pénalités des activités pédagogiques.
 
-SUPER ADMIN, RESPONSABLE PÉDAGOGIQUE
+▶ SUPER ADMIN, RESPONSABLE PÉDAGOGIQUE
 - Disposer d’un accès complet à toutes les parties et données de la plateforme.
 - Gérer les comptes mentors et les cursus, arbitrer les désaccords et valider
   les contenus.
@@ -73,9 +79,11 @@ Les accès et opérations sensibles sont historisés. Les signalements liés à 
 violence, au harcèlement ou à la discrimination sont réservés au Super Admin et
 aux référents nommément désignés.
 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 3. ORGANISATION DES FORMATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-STRUCTURE PÉDAGOGIQUE
+▶ STRUCTURE PÉDAGOGIQUE
 
 Cursus -> Projets -> Tâches et QCM
 
@@ -89,7 +97,7 @@ Cursus -> Projets -> Tâches et QCM
 - Les projets et tâches peuvent inclure du texte, des images, des liens de
   documentation, des objectifs, des prérequis et des échéances.
 
-CRÉATION ET PUBLICATION DES CONTENUS
+▶ CRÉATION ET PUBLICATION DES CONTENUS
 
 - Les mentors peuvent créer et réutiliser leurs cursus.
 - Les statuts de contenu sont : brouillon, en validation, approuvé, publié.
@@ -101,7 +109,7 @@ CRÉATION ET PUBLICATION DES CONTENUS
 - Seul le Super Admin décide si une cohorte en cours adopte cette nouvelle
   version.
 
-COHORTES ET CAMPUS
+▶ COHORTES ET CAMPUS
 
 - Un étudiant appartient à une seule cohorte à la fois.
 - Chaque cohorte suit un cursus commun et dépend d’un seul campus.
@@ -126,9 +134,11 @@ COHORTES ET CAMPUS
   le fuseau horaire du campus.
 - Un jour férié avant une échéance ajoute un jour ouvré à la deadline du projet.
 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 4. APPRENTISSAGE ET ÉVALUATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-TYPES DE CORRECTION
+▶ TYPES DE CORRECTION
 
 Pour chaque tâche, le mentor choisit le mode de correction :
 - Auto-validation, par exemple par des critères ou un checker automatique.
@@ -139,7 +149,7 @@ Pour chaque tâche, le mentor choisit le mode de correction :
 - Chaque tâche notée et chaque QCM reçoit un coefficient dans le cursus.
   Le Super Admin définit les règles globales de pondération.
 
-EXERCICES ET CHECKER GITHUB
+▶ EXERCICES ET CHECKER GITHUB
 
 - L’étudiant peut envoyer un exercice au checker autant de fois qu’il le
   souhaite pendant la période d’accès.
@@ -164,7 +174,7 @@ EXERCICES ET CHECKER GITHUB
 - Le langage et l’environnement du premier exercice pilote restent à définir.
 - Un terminal Linux intégré et isolé est prévu dès le lancement.
 
-QUIZ
+▶ QUIZ
 
 - Les quiz de lancement sont des QCM. Une question peut comporter plusieurs
   bonnes réponses et accorder des points partiels selon la précision des choix.
@@ -187,7 +197,7 @@ QUIZ
   présenté à la prochaine connexion des étudiants absents. Il est obligatoire
   selon le parcours prévu.
 
-NOTATION ET PROGRESSION
+▶ NOTATION ET PROGRESSION
 
 - Le seuil de réussite est de 80 % par cursus. La moyenne générale est aussi
   calculée à partir des activités et de leurs coefficients.
@@ -203,7 +213,9 @@ NOTATION ET PROGRESSION
 - Les exceptions aux pénalités sont décidées par le mentor ou le Super Admin
   avec un motif et un historique.
 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 5. REVUES ENTRE ÉTUDIANTS ET RENDEZ-VOUS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 - Les échanges entre étudiants sont limités aux revues de projets peer-to-peer.
   Aucun forum général ou messagerie d’entraide n’est prévu au lancement.
@@ -217,7 +229,9 @@ NOTATION ET PROGRESSION
 - Des entretiens blancs peuvent être planifiés par cohorte. Ils sont
   obligatoires lorsque le cursus le prévoit.
 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 6. PRÉSENCES ET ÉMARGEMENT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 - La plateforme affiche une demande d’émargement le matin et l’après-midi aux
   jours et heures configurés par cohorte.
@@ -250,9 +264,11 @@ NOTATION ET PROGRESSION
 - Les exports de présence sont disponibles à l’Admin et aux mentors pour leurs
   cohortes.
 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 7. SUIVI ADMINISTRATIF ET QUALITÉ
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-DOSSIERS ÉTUDIANTS
+▶ DOSSIERS ÉTUDIANTS
 
 - Les documents attendus et leurs échéances sont configurés par formation.
 - L’étudiant peut déposer les pièces qui le concernent et suivre leur statut.
@@ -266,7 +282,7 @@ DOSSIERS ÉTUDIANTS
   période d’étude. L’archivage est manuel et suit les règles de conservation
   applicables.
 
-FEEDBACKS ET EXPORTS
+▶ FEEDBACKS ET EXPORTS
 
 - Les mentors peuvent rédiger des feedbacks internes propres à leurs cohortes,
   libres ou associés à des étiquettes prédéfinies.
@@ -280,7 +296,7 @@ FEEDBACKS ET EXPORTS
 - Les informations confidentielles et les dossiers administratifs sont exclus
   des exports par défaut.
 
-QUALITÉ ET SITUATIONS SENSIBLES
+▶ QUALITÉ ET SITUATIONS SENSIBLES
 
 - La plateforme organise les preuves utiles au suivi qualité par formation,
   cohorte et bénéficiaire, avec auteur, date, statut et historique.
@@ -291,7 +307,9 @@ QUALITÉ ET SITUATIONS SENSIBLES
 - Les signalements sensibles sont conservés dans un espace restreint, distinct
   des dossiers ordinaires.
 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 8. EXPÉRIENCE, ACCÈS ET PROTECTION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 - Interface française au lancement, utilisable sur ordinateur et mobile.
 - L’expérience d’apprentissage est vivante, ludique, interactive et orientée
@@ -332,9 +350,11 @@ QUALITÉ ET SITUATIONS SENSIBLES
   réutilisables, documentés et cohérents. Les modules doivent rester lisibles,
   faiblement couplés et simples à faire évoluer.
 
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 9. DÉPLOIEMENT PRÉVU
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-PHASE PILOTE
+▶ PHASE PILOTE
 
 La première phase vise un cursus complet sur une cohorte pilote. Elle comprend
 les rôles, cursus, projets et tâches, la progression, les notes, un premier
@@ -343,14 +363,14 @@ administratifs essentiels, les présences, l’émargement, les liens Google Mee
 associés manuellement, les revues peer-to-peer si le cursus les prévoit et les
 exports PDF nécessaires.
 
-PHASES ULTÉRIEURES
+▶ PHASES ULTÉRIEURES
 
 La création et la synchronisation automatiques des réunions via Google
 Calendar/Meet, les badges et certificats, les notifications multicanales et les
 analyses détaillées pourront être développés après le socle pilote. Les critères
 des badges et certificats restent à définir.
 
-CAPACITÉ ENVISAGÉE
+▶ CAPACITÉ ENVISAGÉE
 
 La plateforme doit viser 100 à 500 étudiants et plusieurs milliers de tests du
 checker par jour.
