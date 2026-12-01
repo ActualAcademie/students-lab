@@ -1,8 +1,11 @@
 # Cahier des charges : plateforme d’apprentissage du développement web
 
-**Version :** 0.1, cadrage initial
-**Statut :** document de travail
-**Date :** 26 novembre 2026
+| Version | Statut | Date |
+| --- | --- | --- |
+| 0.1, cadrage initial | Document de travail | 26 novembre 2026 |
+
+> **Objet du document**
+> Décrire le périmètre fonctionnel, les règles de gestion et les critères d’acceptation de la plateforme.
 
 ## 1. Présentation du projet
 
@@ -24,6 +27,8 @@ Le dépôt GitHub de référence du projet est
 
 Ce document transforme les besoins exprimés en première base de travail. Les
 décisions non encore prises sont indiquées comme telles plutôt que supposées.
+
+---
 
 ## 2. Objectifs
 
@@ -130,6 +135,8 @@ Cette vision complète le checker GitHub selon deux usages :
 - Les tâches interactives soutiennent l’apprentissage guidé.
 - Le checker valide les tâches de projet dans le dépôt attendu, selon le
   contrat défini pour chacune.
+
+---
 
 ## 3. Utilisateurs et rôles
 
@@ -248,6 +255,8 @@ Le Super Admin est le responsable pédagogique. Il peut :
 - Effectuer toute action administrative ou pédagogique, y compris celles
   normalement réservées à l’Admin ou aux mentors.
 
+---
+
 ## 4. Cohortes, cursus et règles d’accès
 
 ### 4.1 Cohortes et campus
@@ -343,6 +352,8 @@ Le modèle retenu est : Cursus → Projet(s) → Tâche(s) et QCM.
   ces données. Les activités équivalentes sont rapprochées dans la cohorte
   d’arrivée. Les activités sans équivalent sont soumises à la validation du
   Super Admin. Le transfert et ses effets sont historisés.
+
+---
 
 ## 5. Cursus, projets et tâches
 
@@ -773,6 +784,8 @@ L’accès et l’export des preuves suivent les permissions des données source
   leur état et leur date de mise à jour. La matrice doit pouvoir suivre
   l’évolution du référentiel national qualité.
 
+---
+
 ## 6. Checker automatique et intégration GitHub
 
 ### 6.1 Fonctionnement attendu
@@ -863,6 +876,8 @@ ont lieu dans un environnement temporaire isolé.
   nettoyage des environnements et des journaux sans secret. Ces règles
   concernent le checker et le terminal Linux.
 
+---
+
 ## 7. Progression et peer-to-peer
 
 ### 7.1 Progression et validation
@@ -907,6 +922,8 @@ Aucun forum général ni messagerie d’entraide n’est prévu.
   un comportement inapproprié.
 
 - Le Super Admin tranche les désaccords et les signalements.
+
+---
 
 ## 8. Exigences transverses
 
@@ -1036,6 +1053,8 @@ La conception technique et la politique RGPD préciseront :
 - La conformité WCAG visée ne vaut pas automatiquement conformité réglementaire
   au RGAA.
 
+---
+
 ## 9. Périmètre de la phase pilote et feuille de route
 
 ### 9.1 Périmètre fonctionnel du pilote
@@ -1118,6 +1137,8 @@ La création et la synchronisation automatisées via Google Calendar et Meet, le
 badges, les notifications multicanales et les analyses avancées sont prévues
 dans une phase ultérieure. Les jalons, délais et critères d’entrée en production
 seront détaillés dans le plan de réalisation.
+
+---
 
 ## 10. Critères d’acceptation initiaux
 
@@ -1502,6 +1523,8 @@ seront détaillés dans le plan de réalisation.
   l’organisme. Le cas échéant, évaluer la conformité selon les exigences
   applicables avant mise en production.
 
+---
+
 ## 11. État des arbitrages
 
 ### 11.1 Décisions intégrées
@@ -1509,6 +1532,8 @@ seront détaillés dans le plan de réalisation.
 Les décisions fonctionnelles confirmées sont intégrées aux sections
 correspondantes. Les points dépendant de la tâche pilote ou de la conception
 technique restent à préciser en section 12.
+
+---
 
 ## 12. Prochaines étapes
 
@@ -1547,6 +1572,8 @@ Les cibles détaillées seront arrêtées pendant la conception technique pour :
 - La disponibilité.
 - Les sauvegardes et la restauration.
 - La sécurité.
+
+---
 
 ## 13. Références officielles de cadrage réglementaire et technique
 
